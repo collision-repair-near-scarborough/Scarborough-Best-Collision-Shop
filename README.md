@@ -334,15 +334,3 @@ Simplicity Car Care figures are network averages. Competitor details are from pu
 Bring your vehicle to **40 Midwest Road, Scarborough, ON M1P 3A9**, Monday to Friday, 8 a.m. to 5 p.m. You can also call [416-755-7651](tel:+14167557651) or email [scarborough@simplicitycarcare.ca](mailto:scarborough@simplicitycarcare.ca). For towing at any hour, call [1-800-871-7612](tel:+18008717612).
 
 [Get a free estimate](https://simplicitycc.com/booking-page?webkey=zFK5xBSUCLMD85AONwWMIRirH8jP7RAW) | [Get directions](https://maps.google.com/?cid=4653267015994443898)
-
-## Page setup
-
-For the web team. This is the search setup used in `simplicity-car-care-scarborough.html`.
-
-| Setting | Value |
-| --- | --- |
-| Title | Collision Repair Scarborough &#124; Simplicity Car Care |
-| Description | Collision repair and auto body shop at Midland and Lawrence. Free estimates, insurance claims help, 24/7 towing. Walk in weekdays or call 416-755-7651. |
-| Canonical address | https://simplicitycc.com/auto-collision-center-locations/simplicity-car-care-scarborough/ |
-| French page | https://simplicitycc.com/fr/nos-succursales/simplicity-soins-dauto-scarborough-2/ |
-| Structured data | Organization, WebSite, AutoBodyShop, WebPage, BreadcrumbList, FAQPage |
